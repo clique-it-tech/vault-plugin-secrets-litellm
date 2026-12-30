@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.2](https://github.com/clique-it-tech/vault-plugin-secrets-litellm/compare/v1.0.1...v1.0.2) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** update Go to 1.26.12 and dependencies, drop Renovate ([#6](https://github.com/clique-it-tech/vault-plugin-secrets-litellm/issues/6)) ([e7e6b61](https://github.com/clique-it-tech/vault-plugin-secrets-litellm/commit/e7e6b61225b1172140e53734bcad9c7ad5fbf4a8))
+
 ## [1.0.1](https://github.com/clique-it-tech/vault-plugin-secrets-litellm/compare/v1.0.0...v1.0.1) (2026-11-04)
 
 
