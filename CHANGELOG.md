@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.3](https://github.com/clique-it-tech/vault-plugin-secrets-litellm/compare/v1.0.2...v1.0.3) (2026-12-30)
+
+### Dependencies
+
+* Update Vault SDK to v0.26.0 and refresh transitive dependencies.
+
 ## [1.0.2](https://github.com/clique-it-tech/vault-plugin-secrets-litellm/compare/v1.0.1...v1.0.2) (2026-12-30)
 
 
